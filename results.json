@@ -1,0 +1,14 @@
+[
+  {
+    "model": "random forest",
+    "spearman": 0.9542,
+    "top5_overlap": 1.0,
+    "accuracy": 0.958
+  },
+  {
+    "model": "extra trees",
+    "spearman": 0.9168,
+    "top5_overlap": 1.0,
+    "accuracy": 0.993
+  }
+]
